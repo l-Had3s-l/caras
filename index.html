@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suscríbete al Newsletter | Revista CARAS</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="JS/script.js" defer></script>
+
+</head>
+<body>
+    <header class="site-header">   
+        <img src="img/logoclaro.png" alt="Logo de la revista CARAS" class="logo-claro">
+    </header>
+
+    <article class="titulo">
+        <h1>Suscríbete al Newsletter</h1>
+        <p>Recibe lo mejor de CARAS directamente en tu bandeja de entrada</p>
+    </article>
+
+  <main>
+    <section class="subscription">
+      <form id="subscriptionForm" class="subscription-form">
+          <input type="text" name="nombre" id="nombre" placeholder="Tu nombre">
+          <span class="error" id="nombreError"></span>
+          <input type="email" name="email" id="email" placeholder="Tu correo electrónico">
+          <span class="error" id="emailError"></span>
+          <button type="submit">Suscribirme</button>
+      </form>
+      <div id="formMessage"></div>
+    </section>
+
+    <section class="benefits">
+      <div class="benefits-text">
+            <h2>¿Por qué unirte a nuestra comunidad?</h2>
+            <p>Contenido exclusivo, entrevistas, moda, realeza y mucho más.</p>
+      </div>
+      <figure class="benefits-image">
+            <img src="img/portada.jpg" alt="Ejemplo de contenido de la revista CARAS">  <!-- agregar mas portadas a manera de galeria -->
+      </figure>
+    </section>
+
+    <section class="testimonials">
+      <h2>Lo que dicen nuestros lectores</h2>
+      <div class="testimonials-grid">
+        <article class="testimonial">
+            <img src="img/avatar1.jpg" alt="Foto de Ana, suscriptora" class="avatar">
+            <blockquote>"CARAS me mantiene al día con lo que realmente me interesa."</blockquote>
+        </article>
+        <article class="testimonial">
+            <img src="img/avatar2.jpg" alt="Foto de Luis, suscriptor" class="avatar">
+            <blockquote>"Me encanta recibir contenido exclusivo cada semana."</blockquote>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <nav class="social-links">
+            <a href="https://www.instagram.com/carasmexico/">Instagram</a>
+            <a href="https://www.facebook.com/Revista.Caras/?locale=es_LA">Facebook</a>
+            <a href="https://x.com/carasmexico?lang=es">X</a>
+      </nav>
+      <p>© 2025 Revista CARAS México</p>
+    </div>
+  </footer>
+</body>
+</html>

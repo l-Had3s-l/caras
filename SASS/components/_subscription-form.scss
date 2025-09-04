@@ -1,0 +1,19 @@
+.subscription-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 20px;
+
+  input {
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #CCC;
+    border-radius: $radius-sm;
+    flex: 1 1 250px;
+  }
+
+  button {
+    @include button($color-secondary);
+  }
+}

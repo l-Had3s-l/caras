@@ -1,0 +1,21 @@
+// Utils
+@import 'utils/variables';
+@import 'utils/mixins';
+
+// Base
+@import 'base/globals';
+
+// Layout
+@import 'layout/header';
+@import 'layout/titulo';
+@import 'layout/benefits';
+@import 'layout/testimonials';
+@import 'layout/footer';
+
+// Components
+@import 'components/subscription-form';
+@import 'components/form-messages';
+@import 'components/from-validation';
+
+// Temas
+@import 'themes/dark-mode';

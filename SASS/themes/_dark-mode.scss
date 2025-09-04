@@ -1,0 +1,33 @@
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: $color-dark-bg;
+    color: $color-dark-text;
+  }
+
+  .subscription-form input {
+    background-color: $color-dark-surface;
+    border: 1px solid #444;
+    color: $color-dark-text;
+  }
+
+  .benefits {
+    background-color: $color-dark-surface;
+  }
+
+  .testimonials {
+    background-color: $color-dark-surface;
+  }
+
+  .testimonial {
+    background-color: $color-dark-card;
+    color: $color-dark-text;
+  }
+
+  .site-footer {
+    background-color: #000;
+  }
+
+  .social-links a {
+    color: $color-dark-text;
+  }
+}

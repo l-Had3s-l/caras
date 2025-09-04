@@ -1,0 +1,36 @@
+.error {
+  color: red;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+#formMessage {
+  margin-top: 1rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  &.show {
+    opacity: 1;
+  }
+}
+
+/* Estados de inputs */
+input {
+  border: 2px solid transparent;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+  &.valid {
+    border-color: green;
+    box-shadow: 0 0 5px rgba(0, 128, 0, 0.4);
+  }
+
+  &.invalid {
+    border-color: red;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.4);
+  }
+}

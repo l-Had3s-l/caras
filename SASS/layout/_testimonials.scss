@@ -1,0 +1,36 @@
+.testimonials {
+  padding: 40px 20px;
+  background-color: $color-light;
+
+  h2 {
+    font-family: $font-serif;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  &-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+}
+
+.testimonial {
+  background: #FFF;
+  padding: 20px;
+  border-radius: $radius-md;
+  text-align: center;
+
+  .avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+  }
+
+  blockquote {
+    font-style: italic;
+    font-family: $font-serif;
+  }
+}
